@@ -335,6 +335,16 @@ common:
     url: https://www.pabbly.com/brand-assets/
   - type: About
     url: https://www.pabbly.com/about-us/
+  - type: UsageTerms
+    url: terms/pabbly-terms-of-service.yml
+  - type: DataProcessing
+    url: privacy/pabbly-privacy-policy.yml
+  - type: Attestations
+    url: compliance/pabbly-compliance.yml
+  - type: Eligibility
+    url: eligibility/pabbly-eligibility.yml
+  - type: DataLicense
+    url: data-license/pabbly-data-license.yml
 integrations:
   - name: Connect
   - name: Pabbly Plus
